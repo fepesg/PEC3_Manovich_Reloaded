@@ -28,7 +28,7 @@
 
 En el presente ensayo se analizan dos ejemplos actuales de hibridación desde la perspectiva de Lev Manovich, usando como referencia su libro "El software toma el mando".
 
-Para entender el concepto de hibridación es importante entender que una vez los medios han sido representados dentro de un ordenador, ya no son independientes, sino que tienen algo en común, un mismo entorno de software, y además, según Manovich indica, *«una vez liberadas a este entorno, han empezado a interaccionar, mutar y fabricar híbridos»* (Manovich, 2013, cap. 3). 
+Para entender el concepto de hibridación es importante entender que una vez los medios han sido representados dentro de un ordenador, ya no son independientes, sino que tienen algo en común, un mismo entorno de software, y además, según Manovich indica, *«una vez liberadas a este entorno, han empezado a interaccionar, mutar y fabricar híbridos»* (El software toma el mando, Lev Manovich). 
 
 Para diferenciarlo respecto a la multimedia, tenemos que tener en cuenta que la multimedia se trata de una combinación de varios medios, pero en el resultado, cada uno mantiene una identidad reconocible, en cambio en la hibridación se produce una fusión en el que se crea un formato hibrido.
 
