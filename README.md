@@ -2,10 +2,12 @@
 
 
 
-> **Autor:** Felipe Juan Santiago Gamundi
-> **Grado:** Grado Multimedia
-> **Curso:** 1r semestre 2026/2027
-> **Asignatura:** Cultura Digital
+> ### Datos del trabajo
+>
+> **Autor:** Felipe Juan Santiago Gamundi  
+> **Grado:** Grado Multimedia  
+> **Curso:** 1r semestre 2026/2027  
+> **Asignatura:** Cultura Digital  
 > **Universidad:** Universitat Oberta de Catalunya (UOC)
 
 **Casos analizados:** Meta Quest 3 y Strava 
