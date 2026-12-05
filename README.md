@@ -35,7 +35,7 @@ Para diferenciarlo respecto a la multimedia, tenemos que tener en cuenta que la 
 
 ## 2. Caso 1: Meta Quest 3
 
-![Imagen de las gafas Meta Quest 3](img/Virtual_reality_headset.jpg)
+![Imagen de las gafas Meta Quest 3](Virtual_reality_headset.jpg)
 
 *Figura 1. Lentes de las gafas de realidad aumentada Meta Quest 3*
 
@@ -64,7 +64,7 @@ Como informático no puedo evitar verlo también desde la capa técnica: lo que 
 
 ## 3. Caso 2: Strava
 
-![Mapa de calor de rutas ciclistas usuarios de Strava en Yogyakarta, Indonesia](img/Strava.jpg)
+![Mapa de calor de rutas ciclistas usuarios de Strava en Yogyakarta, Indonesia](Strava.jpg)
 
 *Figura 2. Mapa de calor de rutas ciclistas de usuarios de Strava en Yogyakarta, Indonesia*
 
